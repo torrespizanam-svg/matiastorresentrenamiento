@@ -24,7 +24,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="fotos/escudo-estrellas-oro-cab.png?v=3">
+<link rel="preload" as="image" href="fotos/escudo-estrellas-oro-cab.webp?v=3">
 <link rel="preload" as="image" href="fotos/sala.webp?v=7" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -1209,7 +1209,7 @@ html,body{overflow-x:clip}
 /* ===== Eén doorlopende pagina: gedeeld ritme, naadloze overgangen, merk in elke kop ===== */
 #v-inicio>section+section{padding-top:clamp(28px,3.4vw,52px)!important;box-shadow:inset 0 1px 0 rgba(255,213,31,.14)}
 #v-inicio>section.dark-sec,#v-inicio>section.alt{background-color:#0b0b0b}
-#site .eyebrow::before,#site .mtx-eb::before,#site .pb2-eb::before{content:"";display:inline-block;width:.95em;height:1em;margin-right:.7em;vertical-align:-.14em;background:url(fotos/escudo-estrellas-oro-cab.png?v=3) center/contain no-repeat}
+#site .eyebrow::before,#site .mtx-eb::before,#site .pb2-eb::before{content:"";display:inline-block;width:.95em;height:1em;margin-right:.7em;vertical-align:-.14em;background:url(fotos/escudo-estrellas-oro-cab.webp?v=3) center/contain no-repeat}
 #site .meet-eb::before{display:none}
 .ce-sello img{max-height:64px;width:auto}
 
@@ -1270,7 +1270,7 @@ html,body{overflow-x:clip}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#inicio">
-      <img class="brand-esc" src="fotos/escudo-estrellas-oro-cab.png?v=3" width="512" height="544" alt="Escudo de Matías Torres, entrenador personal">
+      <img class="brand-esc" src="fotos/escudo-estrellas-oro-cab.webp?v=3" width="512" height="544" alt="Escudo de Matías Torres, entrenador personal">
       <span class="lockup"><b class="esc-name"><img src="fotos/titulos/matias-torres.webp?v=1" width="656" height="120" alt="Matías Torres"></b><small>Entrenamiento personal · Orihuela</small></span>
     </a>
     <button class="burger" id="burger" aria-label="Menú">☰</button>
@@ -1300,7 +1300,7 @@ html,body{overflow-x:clip}
 <!-- ============ INICIO ============ -->
 <div class="view on" id="v-inicio">
   <div class="hero"><div class="hero-bg" data-bg="sala" role="img" aria-label="Sala de entrenamiento del centro Matías Torres en Orihuela"><video class="hero-video hv-l" data-v="chica" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><video class="hero-video hv-r" data-v="centro" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div><div class="wrap">
-    <div class="hero-hrow"><img class="hero-esc" src="fotos/escudo-estrellas-oro-cab.png?v=3" width="512" height="544" alt="" aria-hidden="true" decoding="async"><h1><span class="hero-eyebrow">Entrenador personal en Orihuela</span>Solo tú y tu entrenador.</h1></div>
+    <div class="hero-hrow"><img class="hero-esc" src="fotos/escudo-estrellas-oro-cab.webp?v=3" width="512" height="544" alt="" aria-hidden="true" decoding="async"><h1><span class="hero-eyebrow">Entrenador personal en Orihuela</span>Solo tú y tu entrenador.</h1></div>
     <p class="hero-sub">Entras y te llaman por tu nombre. Tu café ya está en marcha. Durante media hora, nadie te mira ni te mete prisa.</p>
     <div class="cta"><a class="btn btn-hero" href="#reservar">Solicita tu primera valoración</a></div>
     <div class="hero-note">Invitación de la casa · 30 minutos</div>
@@ -2321,7 +2321,7 @@ $("#cPrint").addEventListener("click",()=>{
   const hoy=new Date().toLocaleDateString("es-ES",{day:"2-digit",month:"2-digit",year:"numeric"});
   const tipo={act:"Clientes activos",ina:"Clientes inactivos",all:"Todos los clientes"}[cFil];
   const total="Total: "+cRows.length+" clientes"+(cFil==="act"?" activos":cFil==="ina"?" inactivos":"");
-  const logo=new URL("fotos/escudo-estrellas-oro-cab.png?v=3",location.href).href;
+  const logo=new URL("fotos/escudo-estrellas-oro-cab.webp?v=3",location.href).href;
   const cls=t=>!t?"":/^Mañana/.test(t)?"m":t==="Tarde"?"t":"s";
   const tt=t=>!t?"":t==="Mañana y sábado"?"Mañ. y sáb.":t==="Tarde y sábado"?"Tarde y sáb.":t;
   const body=cRows.map(c=>`<tr class="${cls(c.turno)}"><td class="n">${c._n}</td><td>${esc((c.first_name+" "+(c.surname||"")).trim())}</td><td class="tel">${esc(c.mobile_number||"")}</td><td>${esc(c.email||"")}</td><td class="c">${c.activo===false?"No":"Sí"}</td><td class="tu">${esc(tt(c.turno))}</td></tr>`);
