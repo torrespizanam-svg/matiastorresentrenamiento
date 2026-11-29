@@ -34,7 +34,10 @@ def fix_links(h,page):
             if name=="inicio": return 'href="%s"'%P
             if name in SPA_ONLY: return 'href="%s#%s%s"'%(P,name,("/"+key) if key else "")
         return m.group(0)
-    return re.sub(r'href="#([a-z-]+)(?:/([a-z]+))?"',sub,h)
+    h=re.sub(r'href="#([a-z-]+)(?:/([a-z]+))?"',sub,h)
+    if page: h=re.sub(r'href="(%s)/'%"|".join(SLUG.values()),r'href="../\1/',h)
+    return h
+#(r'href="#([a-z-]+)(?:/([a-z]+))?"',sub,h)
 def fix_assets(h):
     return re.sub(r'((?:src|href|poster|data-src|srcset)=")(?=(?:fotos|video|marca|escudo|favicon|logo-matias|kit-digital)[/.])',r'\1../',h)
 
