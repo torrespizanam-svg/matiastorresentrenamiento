@@ -1869,3 +1869,15 @@ dialog.vdlg video{display:block;width:100%;max-height:calc(94vh - 56px);backgrou
  #site #centro .ce-der p{font-size:14.5px!important;line-height:1.55!important}
  #site #centro .gx-c{display:none!important}
 }
+
+/* ---- web más simple (desktop y móvil) ---- */
+#site #v-inicio .mt-div{display:none!important}
+#site #v-inicio>section{padding-top:72px!important;padding-bottom:72px!important}
+#site #v-inicio #centro .ce-pared{display:none!important}
+#site #v-inicio #centro .ce-der p:nth-child(2){display:none}
+#site #v-inicio #centro .ce-top{display:block!important}
+#site #v-inicio #centro .ce-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+#site #v-inicio #centro,#site #v-inicio #centro .ce-top,#site #v-inicio #centro .ce-main,#site #v-inicio #centro .wrap{background:#0b0b0b!important;background-image:none!important}
+#site #v-inicio #centro::before,#site #v-inicio #centro .ce-top::before,#site #v-inicio #centro .ce-top::after{display:none!important}
+#site #v-inicio #centro .ce-grid{grid-template-columns:1fr 1.2fr}
+@media(max-width:700px){#site #v-inicio>section{padding-top:44px!important;padding-bottom:44px!important}#site #v-inicio #centro .ce-grid{display:block}}
