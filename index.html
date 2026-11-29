@@ -1272,6 +1272,11 @@ footer .nap a{color:var(--yellow);font-weight:600}
 .sellos > .wrap > img{width:auto;height:40px;max-width:100%}
 .sellos a img{width:44px;height:44px}
 @media(max-width:600px){.sellos > .wrap > img{height:auto;width:min(300px,100%)}.sellos a img{width:40px;height:40px}}
+
+/* Vídeo de Nuestra filosofía: bordes fundidos a negro, como la foto de Formación */
+.fil-vid video,#v-sobre .fil-vid video{border-radius:0!important;box-shadow:none!important;background:transparent!important;filter:brightness(.95) contrast(1.05);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.55) 9%,#000 22%,#000 78%,rgba(0,0,0,.55) 91%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.55) 9%,#000 22%,#000 78%,rgba(0,0,0,.55) 91%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%);mask-composite:intersect}
 </style>
 </head>
 <body>
