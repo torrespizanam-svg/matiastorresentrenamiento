@@ -1270,7 +1270,6 @@ html,body{overflow-x:clip}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#inicio">
-      <img class="brand-esc" src="fotos/escudo-estrellas-oro-cab.webp?v=3" width="512" height="544" alt="Escudo de Matías Torres, entrenador personal">
       <span class="lockup"><b class="esc-name"><img src="fotos/titulos/matias-torres.webp?v=1" width="656" height="120" alt="Matías Torres"></b><small>Entrenamiento personal · Orihuela</small></span>
     </a>
     <button class="burger" id="burger" aria-label="Menú">☰</button>
@@ -3617,6 +3616,11 @@ dialog.vdlg video{display:block;width:100%;max-height:calc(94vh - 56px);backgrou
  #site #test .qz{max-width:none!important;margin:0!important}
  #site #test .qz-opts{grid-template-columns:repeat(4,1fr)!important}
 }
+/* logo cabecera: solo el nombre, más grande */
+#site .brand .lockup b.esc-name img{height:58px!important}
+#site header.mini .brand .lockup b.esc-name img{height:46px!important}
+#site .brand .lockup small{margin-top:7px}
+@media(max-width:700px){#site .brand .lockup b.esc-name img{height:36px!important}#site header.mini .brand .lockup b.esc-name img{height:32px!important}}
 @media(max-width:700px){#site #v-inicio>section{padding-top:44px!important;padding-bottom:44px!important}#site #v-inicio #centro .ce-grid{display:block}}
 </style>
 <script>(function(){var w=document.querySelector(".wa-float");if(!w)return;try{if(sessionStorage.getItem("mtWaMin")==="1")w.classList.add("wa-min");if(sessionStorage.getItem("mtWaShort")==="1")w.classList.add("wa-short")}catch(_){}var x=document.getElementById("waX");if(x)x.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();w.classList.add("wa-min");try{sessionStorage.setItem("mtWaMin","1")}catch(_){}});var t=null;function f(){var on=scrollY>innerHeight*.6;w.classList.toggle("wa-on",on);if(on&&!t&&!w.classList.contains("wa-short")&&!w.classList.contains("wa-min")){t=setTimeout(function(){w.classList.add("wa-short");try{sessionStorage.setItem("mtWaShort","1")}catch(_){}},5000)}}addEventListener("scroll",f,{passive:true});f()})();</script>
