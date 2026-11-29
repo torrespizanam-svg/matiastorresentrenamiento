@@ -1352,9 +1352,9 @@ html,body{overflow-x:clip}
     </h2>
     <p class="pb3-punch rv" style="--d:2.6s">No te falta fuerza de voluntad.<b>Te faltaba alguien que supiera lo que hace.</b></p>
     <div class="pb3-beats">
-      <div class="pb3-beat rv" style="--d:.1s"><span>01</span><h3>Una hora. Solo tuya.</h3><p>Tu entrenador no mira el móvil ni atiende a nadie más. Corrige cada repetición y sabe cuándo apretar y cuándo parar.</p></div>
+      <div class="pb3-beat rv" style="--d:.1s"><span>01</span><h3>Una hora. Solo tuya.</h3><p>Tu entrenador no mira el móvil ni atiende a nadie más. Corrige cada repetición.</p></div>
       <div class="pb3-beat rv" style="--d:.25s"><span>02</span><h3>Sin colas. Sin ruido. Sin miradas.</h3><p>Llegas y la sala te está esperando. Tu plan, tu material, tu ritmo.</p></div>
-      <div class="pb3-beat rv" style="--d:.4s"><span>03</span><h3>Todo en el mismo sitio.</h3><p>¿Te duele algo? ¿No sabes qué comer? Fisioterapia y nutrición, aquí mismo. No tienes que buscar fuera.</p></div>
+      <div class="pb3-beat rv" style="--d:.4s"><span>03</span><h3>Todo en el mismo sitio.</h3><p>¿Te duele algo? ¿Dudas con la comida? Fisioterapia y nutrición, aquí mismo.</p></div>
     </div>
     <p class="pb3-rule rv">Nunca más de dos personas por hora.<span>Por eso funciona. Y por eso, a veces, no hay hueco.</span></p>
     <div class="pb2-cta pb3-cta">
@@ -1367,10 +1367,6 @@ html,body{overflow-x:clip}
     <p class="mtx-eb">Para quién es</p>
     <h2 class="mtx-h">Dos caminos.<span>Un mismo método.</span></h2>
     <p class="ctx-lead">Vienes a cambiar tu cuerpo. O vienes a recuperarlo.<br><b>En los dos casos empezamos por el mismo sitio: tú.</b></p>
-    <div class="pqx-2">
-      <div><span>01</span><h3>Cambiar tu cuerpo</h3><p>Perder grasa y ganar músculo a la vez. Fuerza progresiva, hábitos que puedes mantener y resultados que se miden, no que se suponen.</p><p class="pqx-tags">Pérdida de grasa · Fuerza y tono · Mayores y sedentarios</p></div>
-      <div><span>02</span><h3>Recuperarte</h3><p>Una lesión, una operación, un dolor que vuelve una y otra vez. Te acompañamos desde el alta médica hasta que vuelves a hacer tu vida.</p><p class="pqx-tags">Rodilla · Cadera · Espalda · Hombro · Postoperatorio</p></div>
-    </div>
     <div class="pqx-4">
       <div><h4>Privacidad total</h4><p>Sin miradas. Tu hora es solo tuya.</p></div>
       <div><h4>Progreso medible</h4><p>Datos, no sensaciones.</p></div>
@@ -3580,6 +3576,35 @@ dialog.vdlg video{display:block;width:100%;max-height:calc(94vh - 56px);backgrou
  #site #solo-aqui{padding-top:44px!important;padding-bottom:36px!important}
  #site .ce-pared{display:none!important}
 }
+}
+
+/* ---- tipografía más compacta en móvil (home) ---- */
+@media(max-width:700px){
+ #site #v-inicio .pb2-h{font-size:clamp(28px,8.4vw,36px)!important;line-height:1.08!important}
+ #site #v-inicio .pb2-h .pb2-x,#site #v-inicio .pb2-hl{margin-bottom:4px!important}
+ #site #v-inicio .pb3-punch{font-size:17px!important;margin-top:18px!important}
+ #site #v-inicio .pb3-beats{gap:14px!important;margin-top:22px!important}
+ #site #v-inicio .pb3-beat{padding:16px 16px 14px!important}
+ #site #v-inicio .pb3-beat h3{font-size:19px!important}
+ #site #v-inicio .pb3-beat p{font-size:14px!important;line-height:1.45!important}
+ #site #v-inicio .pb3-rule{font-size:18px!important;margin-top:20px!important}
+ #site #v-inicio .pb3-rule span{font-size:13.5px!important}
+ #site #v-inicio .pqx .mtx-h{font-size:clamp(28px,8.4vw,36px)!important}
+ #site #v-inicio .ctx-lead{font-size:15px!important}
+ #site #v-inicio .pqx-4{gap:12px!important;margin-top:18px!important}
+ #site #v-inicio .pqx-4 h4{font-size:14px!important}
+ #site #v-inicio .pqx-4 p{font-size:12.5px!important}
+ #site #v-inicio>section{padding-top:44px!important}
+}
+
+@media(max-width:700px){
+ #site #opiniones .rvx-g{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin-right:calc(var(--mtpad,22px)*-1);padding-right:var(--mtpad,22px);padding-bottom:8px;-webkit-overflow-scrolling:touch}
+ #site #opiniones .rvx-c{flex:0 0 84%;scroll-snap-align:start;margin:0!important}
+ #site #opiniones .rvx-c blockquote{font-size:15px!important;line-height:1.5!important}
+ #site #centro .ce-der p:nth-child(3){display:none}
+ #site #centro .ce-lead{font-size:20px!important;line-height:1.25!important}
+ #site #centro .ce-der p{font-size:14.5px!important;line-height:1.55!important}
+ #site #centro .gx-c{display:none!important}
 }
 </style>
 <script>(function(){var w=document.querySelector(".wa-float");if(!w)return;try{if(sessionStorage.getItem("mtWaMin")==="1")w.classList.add("wa-min");if(sessionStorage.getItem("mtWaShort")==="1")w.classList.add("wa-short")}catch(_){}var x=document.getElementById("waX");if(x)x.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();w.classList.add("wa-min");try{sessionStorage.setItem("mtWaMin","1")}catch(_){}});var t=null;function f(){var on=scrollY>innerHeight*.6;w.classList.toggle("wa-on",on);if(on&&!t&&!w.classList.contains("wa-short")&&!w.classList.contains("wa-min")){t=setTimeout(function(){w.classList.add("wa-short");try{sessionStorage.setItem("mtWaShort","1")}catch(_){}},5000)}}addEventListener("scroll",f,{passive:true});f()})();</script>
