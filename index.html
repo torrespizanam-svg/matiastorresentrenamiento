@@ -3603,6 +3603,20 @@ dialog.vdlg video{display:block;width:100%;max-height:calc(94vh - 56px);backgrou
 #site #v-inicio #centro,#site #v-inicio #centro .ce-top,#site #v-inicio #centro .ce-main,#site #v-inicio #centro .wrap{background:#0b0b0b!important;background-image:none!important}
 #site #v-inicio #centro::before,#site #v-inicio #centro .ce-top::before,#site #v-inicio #centro .ce-top::after{display:none!important}
 #site #v-inicio #centro .ce-grid{grid-template-columns:1fr 1.2fr}
+@media(min-width:901px){
+ #site #v-inicio .pb3-beats{max-width:none!important;margin-top:56px!important}
+ #site #v-inicio .pb3-punch{max-width:none!important;margin-top:44px!important}
+ #site #v-inicio .mt2-body{max-width:none!important}
+ #site #v-inicio .mt2-body p{font-size:clamp(17px,1.35vw,20px)!important}
+ #site #v-inicio .mt2-body .intro{font-size:clamp(24px,2.1vw,32px)!important}
+ #site #v-inicio .mt2-ph{width:clamp(340px,32%,440px)!important}
+}
+@media(min-width:901px){
+ #site #test .qz-head{text-align:left!important;max-width:none!important;margin:0 0 36px!important}
+ #site #test .qz-head p{margin-left:0!important}
+ #site #test .qz{max-width:none!important;margin:0!important}
+ #site #test .qz-opts{grid-template-columns:repeat(4,1fr)!important}
+}
 @media(max-width:700px){#site #v-inicio>section{padding-top:44px!important;padding-bottom:44px!important}#site #v-inicio #centro .ce-grid{display:block}}
 </style>
 <script>(function(){var w=document.querySelector(".wa-float");if(!w)return;try{if(sessionStorage.getItem("mtWaMin")==="1")w.classList.add("wa-min");if(sessionStorage.getItem("mtWaShort")==="1")w.classList.add("wa-short")}catch(_){}var x=document.getElementById("waX");if(x)x.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();w.classList.add("wa-min");try{sessionStorage.setItem("mtWaMin","1")}catch(_){}});var t=null;function f(){var on=scrollY>innerHeight*.6;w.classList.toggle("wa-on",on);if(on&&!t&&!w.classList.contains("wa-short")&&!w.classList.contains("wa-min")){t=setTimeout(function(){w.classList.add("wa-short");try{sessionStorage.setItem("mtWaShort","1")}catch(_){}},5000)}}addEventListener("scroll",f,{passive:true});f()})();</script>
