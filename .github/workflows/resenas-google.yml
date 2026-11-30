@@ -1,0 +1,26 @@
+name: Reseñas de Google
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # cada día, sobre las 6:17 en España (invierno)
+  workflow_dispatch: {}     # botón para lanzarlo a mano
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer reseñas de Google y actualizar la web
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+        run: python3 scripts/actualizar-resenas.py
+      - name: Publicar si ha cambiado
+        run: |
+          if git diff --quiet; then echo "Sin cambios"; exit 0; fi
+          git config user.name "resenas-bot"
+          git config user.email "resenas-bot@users.noreply.github.com"
+          git commit -am "Reseñas de Google actualizadas"
+          git push
